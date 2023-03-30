@@ -1,4 +1,4 @@
-# ## # Welcome to the PoP-RPG-Final-Project- wiki!
+# Welcome to the PoP-RPG-Final-Project- wiki!
 
 **Important program rule:**
 * 'return 0' if something is unsuccessful (e.g. - character failed to kill enemy)
